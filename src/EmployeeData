@@ -1,0 +1,26 @@
+export const EmployeeData = [
+  {
+    id: 1,
+    firstName: "Aniket",
+    lastName: "Sharma",
+    email: "aniket@gmail.com",
+    designation: "Full Stack Developer",
+    salary: "50000",
+  },
+  {
+    id: 2,
+    firstName: "Anjali",
+    lastName: "Galhe",
+    email: "anjali@gmail.com",
+    designation: "Front-end Developer",
+    salary: "30000",
+  },
+  {
+    id: 3,
+    firstName: "Anmol",
+    lastName: "Verma",
+    email: "anmol@gmail.com",
+    designation: "Back-end Developer",
+    salary: "35000",
+  },
+];
